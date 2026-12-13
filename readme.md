@@ -112,7 +112,7 @@ pip install -r requirements.txt
 ### Running the Agent
 Update the command below to match your main entry-point script:
 ```bash
-python main.py
+python main_compitition_playground.py
 ```
 
 ---
